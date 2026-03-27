@@ -1,13 +1,29 @@
-node_modules/
-.env
+# General
 .DS_Store
+*.log
+.env
+.env.local
+.env.*.local
+
+# Local tool state
+.claude/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+node_modules/
 dist/
 build/
-.claude/
+
+# Backend
 backend/target/
 backend/backups/
+backend/logs/
 backend/data.db
 backend/data.db-shm
 backend/data.db-wal
-frontend/dist/
-frontend/node_modules/
+
+# Legacy paths
+rust-server/target/
+rust-server/backups/
+rust-server/data.db
