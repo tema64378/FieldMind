@@ -1,0 +1,11 @@
+target/**
+.vercel/**
+.DS_Store
+.env
+.env.*
+data.db
+data.db-shm
+data.db-wal
+backups/**
+migrations/mysql/mysql_full_dump.sql
+migrations/mysql/.gitignore
